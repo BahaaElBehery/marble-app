@@ -63,7 +63,7 @@ const Attractive = () => {
             return (
               <div
                 key={index}
-                className="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer"
+                className="group relative overflow-hidden rounded-2xl shadow-lg "
                 onClick={() => handleClick(index)}
               >
                 <img
@@ -80,13 +80,11 @@ const Attractive = () => {
                 ></div>
                 <h3
                   className={`absolute bottom-4 left-4 text-white text-lg font-semibold 
-                    opacity-0 transform translate-y-4 transition-all duration-500 py-3 ${
-                      isMobile ? "py-5" : null
+                    opacity-0 transform translate-y-4 transition-all duration-500 py-3 ${isMobile ? "py-5" : null
                     }
-                    ${
-                      isActive
-                        ? "opacity-100 translate-y-0"
-                        : "group-hover:opacity-100 group-hover:translate-y-0"
+                    ${isActive
+                      ? "opacity-100 translate-y-0"
+                      : "group-hover:opacity-100 group-hover:translate-y-0"
                     }`}
                 >
                   {place.title}
